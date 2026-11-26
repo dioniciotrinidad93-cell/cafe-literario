@@ -1,0 +1,1 @@
+Primera versión de Café Literario. Abre libros en TXT y EPUB, los lee en voz alta con la voz del teléfono, pausa y continúa con precisión y guarda dónde te quedaste.
